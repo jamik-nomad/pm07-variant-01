@@ -1,0 +1,4 @@
+2026-12-07T00:12:55+00:00 [INFO] START db=pm07_v01
+2026-12-07T00:12:55+00:00 [INFO] Total backup files: 11
+2026-12-07T00:12:55+00:00 [INFO] backup=/home/jamik/pm07/backups/pm07_v01_20261207_001255.sql
+2026-12-07T00:12:55+00:00 [INFO] END result=OK
